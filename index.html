@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kian Arvand — Creative Developer</title>
+  <meta name="description" content="Kian Arvand is a creative developer crafting interactive web experiences, motion, and design systems.">
+  <meta name="theme-color" content="#07060d">
+  <meta property="og:title" content="Kian Arvand — Creative Developer">
+  <meta property="og:description" content="Interactive web experiences, motion and design systems.">
+  <meta property="og:image" content="icon-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader"><span class="loader-count" id="loaderCount">0</span><span class="loader-name">KIAN ARVAND</span></div>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="logo" data-magnetic><img src="logo.svg" alt="" width="34" height="34"><span>Kian<b>.</b></span></a>
+    <nav class="links">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="kbd" id="cmdBtn" title="Command palette">⌘K</button>
+      <button class="theme" id="themeBtn" aria-label="Toggle theme" data-magnetic>
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow reveal"><span class="dot"></span> Available for freelance — Q1 2027</p>
+      <h1 class="hero-title" aria-label="I build digital experiences people remember">
+        <span class="line"><span>I build digital</span></span>
+        <span class="line"><span>experiences <em class="grad" id="rotator">people remember</em></span></span>
+      </h1>
+      <p class="hero-sub reveal">Creative developer &amp; motion designer based in Berlin. Ten years turning bold ideas into fast, accessible, unforgettable products for studios, startups and brands.</p>
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn primary" data-magnetic>See selected work <span>→</span></a>
+        <a href="#contact" class="btn ghost" data-magnetic>Let's talk</a>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Skills">
+      <div class="track">
+        <span>WebGL</span><i>✦</i><span>Three.js</span><i>✦</i><span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>GSAP</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Figma</span><i>✦</i><span>Node.js</span><i>✦</i><span>Motion</span><i>✦</i><span>Accessibility</span><i>✦</i>
+        <span>WebGL</span><i>✦</i><span>Three.js</span><i>✦</i><span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>GSAP</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Figma</span><i>✦</i><span>Node.js</span><i>✦</i><span>Motion</span><i>✦</i><span>Accessibility</span><i>✦</i>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat reveal"><b data-count="10">0</b><span>years crafting</span></div>
+      <div class="stat reveal"><b data-count="84">0</b><span>projects shipped</span></div>
+      <div class="stat reveal"><b data-count="27">0</b><span>awards &amp; mentions</span></div>
+      <div class="stat reveal"><b data-count="99">0</b><span>Lighthouse avg.</span></div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <h2 class="reveal">Selected work</h2>
+        <div class="filters reveal" id="filters">
+          <button class="active" data-f="all">All</button>
+          <button data-f="web">Web</button>
+          <button data-f="3d">3D</button>
+          <button data-f="brand">Brand</button>
+        </div>
+      </div>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="section-head"><span class="num">02</span><h2 class="reveal">About</h2></div>
+      <div class="about-grid">
+        <div class="portrait reveal" data-tilt>
+          <div class="portrait-inner">
+            <svg viewBox="0 0 200 240" aria-hidden="true">
+              <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98cff"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs>
+              <circle cx="100" cy="88" r="44" fill="url(#pg)"/>
+              <path d="M24 240c4-56 38-90 76-90s72 34 76 90z" fill="url(#pg)" opacity=".85"/>
+            </svg>
+            <span class="tag">Kian · 31 · Berlin</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="lead reveal">I sit where design meets engineering. I prototype in code, obsess over the last 10% of polish, and believe great interfaces should feel <em>alive</em>.</p>
+          <p class="reveal">Before going independent I led the creative tech team at a Berlin studio, shipping launches for automotive, fashion and music clients. Today I partner with teams who want something that looks unlike anything else and still loads in under a second.</p>
+          <div class="skills reveal">
+            <div><h4>Build</h4><p>TypeScript, React, Next.js, Astro, Node, WebGL, GLSL</p></div>
+            <div><h4>Move</h4><p>GSAP, Framer Motion, Lottie, After Effects, Blender</p></div>
+            <div><h4>Design</h4><p>Figma, design systems, type, creative direction</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <div class="section-head"><span class="num">03</span><h2 class="reveal">Journey</h2></div>
+      <ol class="timeline">
+        <li class="reveal"><time>2024 — now</time><div><h3>Independent</h3><p>Creative development for brands and startups across Europe.</p></div></li>
+        <li class="reveal"><time>2020 — 2024</time><div><h3>Lead Creative Technologist · Nordlicht Studio</h3><p>Built a 6-person team, 30+ campaign sites, two FWA of the Day.</p></div></li>
+        <li class="reveal"><time>2018 — 2020</time><div><h3>Front-end Engineer · Pulse Labs</h3><p>Design system and animation library used by 40 product teams.</p></div></li>
+        <li class="reveal"><time>2016 — 2018</time><div><h3>Junior Developer · Freelance</h3><p>Websites for musicians, cafés and small agencies. Learned everything the hard way.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section quotes">
+      <div class="quote-wrap reveal">
+        <blockquote id="quote">“Kian turned a vague moodboard into the best-performing launch we've ever had.”</blockquote>
+        <cite id="quoteBy">Lena Fischer — Head of Brand, Volta Audio</cite>
+        <div class="quote-dots" id="quoteDots"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head"><span class="num">04</span><h2 class="reveal">Let's build something</h2></div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="lead">Have a project, an idea, or just want to say hi? My inbox is always open.</p>
+          <button class="email" id="copyEmail" data-magnetic>hello@kianarvand.dev <span>Copy</span></button>
+          <div class="socials">
+            <a href="#" data-magnetic>GitHub</a><a href="#" data-magnetic>Dribbble</a><a href="#" data-magnetic>LinkedIn</a><a href="#" data-magnetic>X</a>
+          </div>
+          <p class="clock">Berlin · <span id="clock">--:--</span></p>
+        </div>
+        <form class="form reveal" id="form">
+          <label><span>Name</span><input name="name" required autocomplete="name"></label>
+          <label><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span>Budget</span>
+            <div class="pills" id="budget">
+              <button type="button" class="active">&lt; €5k</button><button type="button">€5–15k</button><button type="button">€15k+</button>
+            </div>
+          </label>
+          <label><span>Message</span><textarea name="msg" rows="4" required></textarea></label>
+          <button class="btn primary" data-magnetic>Send message <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Kian Arvand. A fictional person.</span>
+    <a href="#top" data-magnetic>Back to top ↑</a>
+  </footer>
+
+  <a class="watermark" href="https://TheRITM.cv" target="_blank" rel="noopener">TheRITM.cv</a>
+
+  <!-- Project modal -->
+  <dialog id="modal" class="modal">
+    <button class="close" data-close aria-label="Close">✕</button>
+    <div class="modal-art" id="mArt"></div>
+    <div class="modal-body">
+      <span class="modal-cat" id="mCat"></span>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+      <ul class="modal-meta" id="mMeta"></ul>
+    </div>
+  </dialog>
+
+  <!-- Command palette -->
+  <dialog id="cmd" class="cmd">
+    <input id="cmdInput" placeholder="Type a command or search…" autocomplete="off">
+    <ul id="cmdList"></ul>
+  </dialog>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
